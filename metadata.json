@@ -1,0 +1,6 @@
+{
+  "name": "VIP MX Trade & Telegram Predictor Bot",
+  "description": "Powerful Big/Small & Color trading prediction platform with automated Telegram Bot API notifications, live period sync, advanced AI trend algorithms, win rate statistics, and direct signal broadcasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
